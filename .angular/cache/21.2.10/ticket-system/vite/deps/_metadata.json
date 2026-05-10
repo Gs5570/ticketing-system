@@ -1,0 +1,58 @@
+{
+  "hash": "11e17573",
+  "configHash": "091e7e4a",
+  "lockfileHash": "2e304282",
+  "browserHash": "dc5614fa",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "8153ea9f",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "9517943b",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "320feed6",
+      "needsInterop": false
+    },
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "ea3acc36",
+      "needsInterop": false
+    },
+    "@angular/fire/firestore": {
+      "src": "../../../../../../node_modules/@angular/fire/fesm2022/angular-fire-firestore.mjs",
+      "file": "@angular_fire_firestore.js",
+      "fileHash": "68335f3e",
+      "needsInterop": false
+    },
+    "@angular/fire/app": {
+      "src": "../../../../../../node_modules/@angular/fire/fesm2022/angular-fire-app.mjs",
+      "file": "@angular_fire_app.js",
+      "fileHash": "cdd5a0ce",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-AZ6XTKEA": {
+      "file": "chunk-AZ6XTKEA.js"
+    },
+    "chunk-5VZ3C6IE": {
+      "file": "chunk-5VZ3C6IE.js"
+    },
+    "chunk-W6YZCB4V": {
+      "file": "chunk-W6YZCB4V.js"
+    },
+    "chunk-LM63EJXR": {
+      "file": "chunk-LM63EJXR.js"
+    }
+  }
+}
